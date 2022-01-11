@@ -23,3 +23,21 @@ Rough and steps
 ### PLAID Environments
 * An extension of the major environments
 
+## Installation Instructions
+See [README.md](https://github.com/GAIDG-Lab/TerrainRLSim#readme)
+
+## Libraries Support Available
+* OpenGL >= 3.3
+* Premake >= 4
+* Python Library >= 3.5
+
+## Paper Reference
+Paper reference: <a href="https://arxiv.org/pdf/1804.06424.pdf" target="_blank">https://arxiv.org/pdf/1804.06424.pdf</a>
+
+# Support and Collaboration
+* FAQ Page
+* Ask a Question
+* Submit an Issue
+
+# Information
+* Change Log
