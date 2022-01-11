@@ -32,7 +32,7 @@ See [README.md](https://github.com/GAIDG-Lab/TerrainRLSim#readme)
 * Python Library >= 3.5
 
 ## Paper Reference
-Paper reference: [https://arxiv.org/pdf/1804.06424.pdf"](https://arxiv.org/pdf/1804.06424.pdf)
+Paper reference: [https://arxiv.org/pdf/1804.06424.pdf](https://arxiv.org/pdf/1804.06424.pdf)
 
 # Support and Collaboration
 * FAQ Page
